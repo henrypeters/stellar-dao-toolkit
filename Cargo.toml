@@ -1,0 +1,6 @@
+[workspace]
+members = [
+    "contracts/governance",
+    "contracts/treasury",
+]
+resolver = "2"

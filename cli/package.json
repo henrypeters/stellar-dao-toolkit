@@ -1,0 +1,18 @@
+{
+  "name": "stellar-dao-cli",
+  "version": "0.1.0",
+  "description": "CLI for interacting with Stellar DAO Toolkit",
+  "bin": {
+    "stellar-dao": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "stellar-dao-sdk": "*",
+    "commander": "^12.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "stellar-dao-toolkit",
+  "version": "0.1.0",
+  "description": "Governance framework for building DAOs on Stellar Soroban",
+  "private": true,
+  "workspaces": [
+    "sdk",
+    "cli"
+  ],
+  "scripts": {
+    "build": "yarn workspace stellar-dao-sdk build && yarn workspace stellar-dao-cli build",
+    "test": "yarn workspace stellar-dao-sdk test",
+    "lint": "eslint 'sdk/src/**/*.ts' 'cli/src/**/*.ts'",
+    "fmt": "prettier --write 'sdk/src/**/*.ts' 'cli/src/**/*.ts'"
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "eslint": "^8.57.0",
+    "prettier": "^3.2.5",
+    "typescript": "^5.4.5"
+  }
+}
